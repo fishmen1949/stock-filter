@@ -28,7 +28,7 @@ CODES_FILE = os.path.join(BASE_DIR, 'stock_codes.json')
 def load_config():
     """加载外部配置文件"""
     defaults = {
-        'port': 8888, 'push_interval': 1, 'push_interval_break': 5,
+        'port': 8000, 'push_interval': 1, 'push_interval_break': 5,
         'push_interval_closed': 30, 'batch_size': 150, 'concurrent_limit': 20,
         'request_timeout': 4,
         'market_indices': [
