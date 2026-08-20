@@ -1,5 +1,5 @@
 {
-  "port": 8888,
+  "port": 8000,
   "push_interval": 1,
   "push_interval_break": 5,
   "push_interval_closed": 30,
